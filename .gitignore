@@ -1,0 +1,11 @@
+# Cloned Megatron-LM-das repo, local datasets, tokenizers, runtime outputs, and caches
+Megatron-LM-das/
+data/
+Qwen3-8B-tokenizer/
+dcu_bench/results/
+*.bin
+*.idx
+*.jsonl
+__pycache__/
+*.pyc
+.pytest_cache/
