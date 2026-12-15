@@ -9,3 +9,10 @@ dcu_bench/results/
 __pycache__/
 *.pyc
 .pytest_cache/
+
+# DeepSeek-V3 local assets and run outputs
+/Deepseek_v3/datasets/*
+!/Deepseek_v3/datasets/README.md
+/Deepseek_v3/logs/
+/Deepseek_v3/results/
+/Deepseek_v3/traces/
